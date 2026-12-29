@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#100c16">
+
+    <title>Our Little Memories  ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+    </div>
+
+    <!-- Floating Decorations -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Main Website -->
+    <main class="website">
+
+        <!-- HERO -->
+        <header class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-symbol">♡</div>
+
+                <p class="eyebrow">
+                    A COLLECTION OF OUR MOMENTS
+                </p>
+
+                <h1>
+                    Our Little Memories
+                    <span>Moad & sossy</span>
+                </h1>
+
+                <p class="hero-description">
+                    Some moments deserve to live forever.
+                    Here are the little pieces of our story.
+                </p>
+
+                <div class="hero-decoration">
+                    <span></span>
+                    <span>✧</span>
+                    <span></span>
+                </div>
+
+                <a href="#memories" class="explore-button">
+                    Explore Our Memories
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>MADE WITH LOVE</span>
+                <span>EST. OUR STORY</span>
+            </div>
+
+        </header>
+
+        <!-- MEMORIES SECTION -->
+        <section class="memories-section" id="memories">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    OUR JOURNEY
+                </p>
+
+                <h2>
+                    Moments <span>To Remember</span>
+                </h2>
+
+                <p>
+                    Every photograph has a story.
+                    Every date brings back a feeling.
+                </p>
+
+            </div>
+
+            <!-- Album Information -->
+            <div class="album-info">
+
+                <div class="info-item">
+                    <span class="info-number" id="memory-count">0</span>
+                    <span class="info-label">Memories</span>
+                </div>
+
+                <div class="info-divider"></div>
+
+                <div class="info-item">
+                    <span class="info-number">∞</span>
+                    <span class="info-label">Beautiful Moments</span>
+                </div>
+
+            </div>
+
+            <!-- Memories Grid -->
+            <div class="memories-grid" id="memories-grid">
+
+                <!-- JavaScript will display memories here -->
+
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="empty-state">
+
+                <div class="empty-icon">♡</div>
+
+                <h3>Our story is waiting...</h3>
+
+                <p>
+                    Beautiful memories will find their place here.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FINAL SECTION -->
+        <section class="closing-section">
+
+            <div class="closing-line"></div>
+
+            <div class="closing-heart">♥</div>
+
+            <h2>
+                The best is yet <span>to come.</span>
+            </h2>
+
+            <p>
+                This album may hold our memories,
+                but our story is still being written.
+            </p>
+
+            <div class="closing-signature">
+                Forever collecting moments ♡
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <p>
+                OUR LITTLE UNIVERSE
+                <span>✧</span>
+                MADE WITH LOVE
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- MEMORY VIEWER -->
+    <div class="memory-modal" id="memory-modal">
+
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+
+        <div class="modal-content">
+
+            <button
+                class="close-modal"
+                id="close-modal"
+                aria-label="Close memory"
+            >
+                ×
+            </button>
+
+            <div class="modal-image-container">
+
+                <img
+                    id="modal-image"
+                    src=""
+                    alt="Our memory"
+                >
+
+            </div>
+
+            <div class="modal-details">
+
+                <p class="modal-date" id="modal-date"></p>
+
+                <h2 id="modal-title"></h2>
+
+                <p id="modal-description"></p>
+
+                <div class="modal-heart">♡</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
